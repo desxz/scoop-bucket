@@ -1,0 +1,14 @@
+{
+    "version": "0.1.0",
+    "description": "Run commands, tests and local CI steps in isolated CoW snapshots",
+    "homepage": "https://github.com/desxz/dene",
+    "license": "MIT",
+    "url": "https://github.com/desxz/dene/releases/download/v0.1.0/dene-v0.1.0-x86_64-pc-windows-msvc.tar.gz",
+    "hash": "43db00299aa5bc2e112309b86f8d4fe39a5e357c85c93febacce2fb02042b17f",
+    "bin": [
+        [
+            "dene-v0.1.0-x86_64-pc-windows-msvc\\dene.exe",
+            "dene"
+        ]
+    ]
+}
