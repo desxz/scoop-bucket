@@ -4,7 +4,7 @@
     "homepage": "https://github.com/desxz/dene",
     "license": "MIT",
     "url": "https://github.com/desxz/dene/releases/download/v0.1.0/dene-v0.1.0-x86_64-pc-windows-msvc.tar.gz",
-    "hash": "e2e6ea7503350af563002b062b272f29110780bf28eaae172aa7a8184921f94d",
+    "hash": "4516734cee3f4c4c35859a3a46c959981496cc3c2ced22538730f72490aefbf6",
     "bin": [
         [
             "dene-v0.1.0-x86_64-pc-windows-msvc\\dene.exe",
